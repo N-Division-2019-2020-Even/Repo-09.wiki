@@ -7,5 +7,5 @@
 | pen holder | nuts | clamp | slots | 
 | pen movement | stepper | servo | DC motor |
 | ------------- |--------|-------|----------|  
-| On  | Remote | Bluetooth | plug | 
-| completion of the process  | LED | Beep sound | vibration |  
+| On  | Remote | Bluetooth | apps | 
+| completion of the process  | LED | Buzzer | vibration |  
