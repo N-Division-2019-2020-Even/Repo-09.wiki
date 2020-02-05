@@ -49,7 +49,38 @@
 
 ## It uses an Android phone to capture images and process them, and a simple Arduino-powered delta robot wielding a brush pen to sketch them.
 
-	## CNC pen holder
+## CNC pen holder
+![image](https://user-images.githubusercontent.com/60171036/73819242-2033cc00-4815-11ea-832d-8f7e35d4df9c.png)
+ ### This can be used as a good concept for making circular figures.
+
+ ### Drawing Robot is a simple CNC Drawing Robot, capable of writing or drawing on almost any flat surface. It can write with gel pens, permanent markers, and a variety of other writing implements to handle an endless number of applications. Its writing head extends beyond the machine, making it possible to draw on objects bigger than the machine itself.
+### Drawing bot's technology consists of two machine learning models -one to generate images from text descriptions, and another that uses text decryptions to judge the authenticity of the generated images. the former tries to get fake pictures past the latter but the latter doesn't want to be fooled to create higher quality images.
+### The new artificial intelligence technology that's something of an artist -a drawing bot is capable of creating images from text descriptions of an object. The drawing bot 's underlying technology, known as Generative Adversarial Network(GAIN), is reportedly made up two machine learning.	
+
+ 
+
+## Suggested applications include:
+### • Decoration Drawing
+### • Computer artwork
+### • Technical drawing
+### • Notes and cards
+### • Writing signatures
+### • Signing diplomas and other certificates
+### • "Hand-written" lists.
+
+ ## Uses and basic application of drawing bot:
+###  It creates high quality art.
+### It utilizes series of landscape extensions.
+### It is extremely versatile.
+### The compatible nature with pen holder.
+### Writes simple letters.
+### It is convenient to use. 
+
+
+
+
+
+
 
 
 
