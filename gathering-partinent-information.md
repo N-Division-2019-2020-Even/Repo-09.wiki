@@ -47,6 +47,11 @@
 ![image](https://user-images.githubusercontent.com/60171036/73819071-b74c5400-4814-11ea-8e82-d1e2c417fccc.png)
 ![image](https://user-images.githubusercontent.com/60171036/73819110-d5b24f80-4814-11ea-8f9e-d906f7b6d880.png)
 
+## It uses an Android phone to capture images and process them, and a simple Arduino-powered delta robot wielding a brush pen to sketch them.
+
+	## CNC pen holder
+
+
 
 
 
