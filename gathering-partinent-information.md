@@ -18,4 +18,35 @@
 ### 	https://youtu.be/MbpT907qIHg
 
 
+## 6.What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
+### −	1
+### one Arduino UNO or equivalent
+### Adafruit is now the US Manufacture for Genuine Arduinos! Get them from the source.
+### adafruit.com/products/50
+### −	2
+### Twelve Male-male jumpers
+### At least two should be 6", the rest can be 3".
+### adafruit.com/products/1956
+### −	3
+### one Caster 5/8" bearing
+### Bearings are used to rotating the drawing pencil
+### mcmaster.com/#96455k58/=yskbki
+### −	4
+### one Micro servo
+### Tiny little servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds you're used to but smaller
+### adafruit.com/products/169
+
+## 1.	Make sure that the information you collect are recent enough.
+### o	Yes, the information is recent
+
+## 2.	What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
+
+## 3.	Images of drawing bot
+
+
+
+
+
+
+
 
