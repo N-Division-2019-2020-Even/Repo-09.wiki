@@ -42,6 +42,8 @@
 ## 2.	What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
 
 ## 3.	Images of drawing bot
+![image](https://user-images.githubusercontent.com/60171036/73818689-f1692600-4813-11ea-8d29-da5045eaf09d.png)
+
 
 
 
