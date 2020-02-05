@@ -16,9 +16,10 @@
 ### 	https://youtu.be/HqNNfz5rJiE
 ### 	https://youtu.be/T0jwdrgVBBc
 ### 	https://youtu.be/MbpT907qIHg
+## 4.Table 1 Information Collected by various sources
 
 
-## 6.What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
+## 5.What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
 ### −	1
 ### one Arduino UNO or equivalent
 ### Adafruit is now the US Manufacture for Genuine Arduinos! Get them from the source.
