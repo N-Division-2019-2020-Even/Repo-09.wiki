@@ -43,6 +43,8 @@
 
 ## 3.	Images of drawing bot
 ![image](https://user-images.githubusercontent.com/60171036/73818689-f1692600-4813-11ea-8d29-da5045eaf09d.png)
+![image](https://user-images.githubusercontent.com/60171036/73819006-91bf4a80-4814-11ea-8a72-b80572b2071a.png)
+
 
 
 
