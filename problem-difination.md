@@ -18,7 +18,7 @@
 | Do you want any indication unit? | F |
 
 # problem definition 
-## Drawing Bot Machine which able to do simple sketches like square rectangle circle and so on. It does movement along x axis and along y axis and it is semi-automated Machine and weight of the machine is about 2kg, and volume of the bot is 15*30*25cm(dimensions), it takes 2-3 months to finish, it Has a budget of Rs.3000-4000. Is must be portable machine It contains holder which holds the pen as well as sheet, it will operate by application through Bluetooth. After completion of process it will send the message to user.
+## Drawing Bot Machine which able to do simple sketches like square rectangle circle and so on. It does movement along x axis and along y axis and it is semi-automated Machine and weight of the machine is about 2kg, and volume of the bot is 15-30-25cm(dimensions), it takes 2-3 months to finish, it Has a budget of Rs.3000-4000. Is must be portable machine It contains holder which holds the pen as well as sheet, it will operate by application through Bluetooth. After completion of process it will send the indication to user.
 
 # functional tree
 ![image](https://user-images.githubusercontent.com/60171036/73820484-e87a5380-4817-11ea-947c-b5e5a86df7be.png)
