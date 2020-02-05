@@ -17,7 +17,8 @@
 ### 	https://youtu.be/T0jwdrgVBBc
 ### 	https://youtu.be/MbpT907qIHg
 ## 4.Table 1 Information Collected by various sources
-![image](https://user-images.githubusercontent.com/60171036/73820859-b0bfdb80-4818-11ea-8267-128304015167.png)
+![image](https://user-images.githubusercontent.com/60171036/73821008-fb415800-4818-11ea-9185-e0257113ec69.png)
+
 
 
 
