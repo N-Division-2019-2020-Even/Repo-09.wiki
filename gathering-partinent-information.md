@@ -17,6 +17,8 @@
 ### 	https://youtu.be/T0jwdrgVBBc
 ### 	https://youtu.be/MbpT907qIHg
 ## 4.Table 1 Information Collected by various sources
+![image](https://user-images.githubusercontent.com/60171036/73820859-b0bfdb80-4818-11ea-8267-128304015167.png)
+
 
 
 ## 5.What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
