@@ -16,8 +16,6 @@
 | What is your aim for building this machine? | Draw the simple geometric sketches | F |
 | Do you want any movement ? | yes it should do along x and y axis | F |
 
-
-
 |serial number | objective |
 |--------------|-----------|
 | 1 | semi-automated |
@@ -25,7 +23,7 @@
 | 3 | cost efficient |
 | 4 | standard material |
 
-### problem definition 1.2:
+### problem definition 1.1:
 
 ### The drawing bot must be portable. It should be cost Efficient. And which is semi automated. Which be made up standard part
 
@@ -37,7 +35,7 @@
 | 4 | The drawing bot will be able to draw sketches on paper |
 | 5 | Use only three motor to build a bot |
 ###  
-# problem definition 1.3:
+##  problem definition 1.2:
 
 ### It should be complete with in 2-3 months. Dimensions of the bot must be 15-30-25. The weight of the bot should not exceed 2.5 kg. The drawing bot will be able to draw sketches on paper. 
 
@@ -50,7 +48,7 @@
 | 5 | It can be operated by Bluetooth |
 | 6 | It should do the x-axis and y-axis movement |
 
-# problem definition 1.4:
+##  problem definition 1.3:
 
 ### The drawing bot should do the x axis and y axis movement. contains holder unit which the hold marker and the paper also. It contain drawing unit should be able to draw geometric shapes. It must send the message after completion of work. it can be operated by Bluetooth.
 
