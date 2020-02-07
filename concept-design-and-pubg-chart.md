@@ -19,7 +19,7 @@
 | |Score +| | |+7|+20|
 | |Score -| | |-23|-25|
 | |TOTAL| |0|-16|-5|
-## The best concept choosen is Design 1
+## The best concept selected is Design 1
 
 # Justification:
 
