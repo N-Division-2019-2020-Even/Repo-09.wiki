@@ -47,14 +47,18 @@
 
 ## 3.	Images of drawing bot
 ![image](https://user-images.githubusercontent.com/60171036/73818689-f1692600-4813-11ea-8d29-da5045eaf09d.png)
+
 ![image](https://user-images.githubusercontent.com/60171036/73819006-91bf4a80-4814-11ea-8a72-b80572b2071a.png)
+
 ![image](https://user-images.githubusercontent.com/60171036/73819071-b74c5400-4814-11ea-8e82-d1e2c417fccc.png)
+
 ![image](https://user-images.githubusercontent.com/60171036/73819110-d5b24f80-4814-11ea-8f9e-d906f7b6d880.png)
 
 ## It uses an Android phone to capture images and process them, and a simple Arduino-powered delta robot wielding a brush pen to sketch them.
 
 ## CNC pen holder
 ![image](https://user-images.githubusercontent.com/60171036/73819242-2033cc00-4815-11ea-832d-8f7e35d4df9c.png)
+
  ### This can be used as a good concept for making circular figures.
 
  ### Drawing Robot is a simple CNC Drawing Robot, capable of writing or drawing on almost any flat surface. It can write with gel pens, permanent markers, and a variety of other writing implements to handle an endless number of applications. Its writing head extends beyond the machine, making it possible to draw on objects bigger than the machine itself.
