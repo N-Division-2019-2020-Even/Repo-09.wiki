@@ -59,6 +59,7 @@
 ## The design of Drawing bot is must be cost efficient and it is semi-automated it must be portable. What ever the material are using here is must be qualities. And weight of the machine is about 2kg, and volume of the bot is 15-30-25cm(dimensions), The bot will be able to draw sketches on paper not on other object, it takes 2-3 months to finish, It does movement along x and y axis. It contains holder which holds the pen as well as paper, which able to draw simple geometry shapes.it will operate by application(app)through Bluetooth. After completion of process it will send the indication to user.
 
 # functional tree
-![image](https://user-images.githubusercontent.com/60171036/73820484-e87a5380-4817-11ea-947c-b5e5a86df7be.png)
+![image](https://user-images.githubusercontent.com/60171036/74037504-6db26380-49e4-11ea-9362-cc4b67d07dd5.png)
+
 
 
