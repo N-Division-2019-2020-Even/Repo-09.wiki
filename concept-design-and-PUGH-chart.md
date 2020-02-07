@@ -16,10 +16,10 @@
 |1|Accuracy and precise|9|DATUM|-|--|
 |2|cost|8|DATUM|-|+|
 |3|Semi automated|7|DATUM|+|-|
-|4|Portability|6|DATUM|-|++|
-| |Score +| | |+7|+20|
+|4|Portability|6|DATUM|-|+|
+| |Score +| | |+7|+14|
 | |Score -| | |-23|-25|
-| |TOTAL| |0|-16|-5|
+| |TOTAL| |0|-16|-11|
 ## The best concept selected is Design 1
 
 # Justification:
