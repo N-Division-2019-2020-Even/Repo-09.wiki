@@ -1,15 +1,14 @@
-# problem difination
-
+# problem definition
 
 | Questions | OBJECTIVE (O) / FUNCTION (F) / CONSTRAINTS (C) |
 |------------| ------ |
-| What is your budget? | C |
+| Use only A4 size sheets to draw | C |
 | What is time duration to build a bot? | C |
 | What is the dimensions of drawing bot? | C |
 | From what device you want to operate? | F |
 | Whether the drawing bot should be fully automated or semi-automated? | O |
 | The bot should be portable | O |
-| It should be safe to use  | O | 
+| It must be accurate and precise | O | 
 | It should be cost efficient | O |
 | What ever the parts used, that must be qualities | O |
 | What is the weight of your bot? | C |
@@ -20,19 +19,29 @@
 | what is the life span of the bot? | C |
 
 # problem definition 
-## Drawing Bot Machine which able to do simple sketches like square rectangle circle and so on. It should be safe to use.
-It must be cost efficient It does movement along x axis and along y axis and it is semi-automated Machine and weight of the machine is about 2kg, and volume of the bot is 15-30-25cm(dimensions), it takes 2-3 months to finish, it Has a budget of Rs.3000-4000. Is must be portable machine It contains holder which holds the pen as well as sheet, it will operate by application through Bluetooth. After completion of process it will send the indication to user.
+## The design of Drawing bot is must be cost efficient and it is semi-automated it must be portable it should be accurate and precise and weight of the machine is about 2kg, and volume of the bot is 15-30-25cm(dimensions), it takes 2-3 months to finish, It does movement along x axis and along y axis It contains holder which holds the pen as well as paper, which able to draw simple geometry shapes.it will operate by application(app)through Bluetooth. After completion of process it will send the indication to user.
 
 
-objectives are:
-semi-automated
-portable
-safety
-cost efficiency
-Quality 
-Use of standard part
+# objectives are:
+### semi-automated
+### portable
+### accurate and precise
+### cost efficiency
 
- 
+# constraints are:
+### 2-3 months to finish
+### dimensions are 15-30-25cm
+### The life span of our bot is 6 months
+
+
+
+
+# functions are:
+### Indication unit
+### holding unit
+### drawing 
+### movement
+
 
 
 
