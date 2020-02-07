@@ -9,6 +9,7 @@
 # Design 3:
 
 ![image](https://user-images.githubusercontent.com/60171036/74031475-9c760d00-49d7-11ea-995b-2ada470cd7de.png)
+
 # PUGH CHART
 |SL.NO|Objective|Weightage|Design 1|Design 2|Design 3|
 |---|---|---|---|---|---|
@@ -22,6 +23,7 @@
 ## The best concept selected is Design 1
 
 # Justification:
+This is one of the innovative machine when compared to other machine or projects as it will be very helpful in future. This machine is portable that is we can carry it anywhere that makes it unique from all other. It is cost efficient. It is not completely automated but is semi-automated. It will be very helpful for those works which require accuracy and precision. So it involves in all our objective. By using edge clamp we prepare this holding unit so is can easily hold the pen and paper as well. Here we are using conveyer belt mechanism (X-Y plotter) for X- axis movement we use one stepper motor, similarly for Y axis movement we use another stepper motor, and for holding we are using toy server motor. Using marker we draw the simple geometric shapes. So it might be one of the best design and an innovative design. Which will be very helpful for future aspects also.  Hence we took this design as our project
 
 
 
