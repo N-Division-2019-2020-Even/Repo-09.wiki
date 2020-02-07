@@ -18,38 +18,37 @@
 
 
 
-### |serial number | objective |
-### |--------------|-----------|
-### | 1 | semi-automated |
-### | 2 | portable |
-### | 3 | cost efficient |
-### | 4 | standard material |
+|serial number | objective |
+|--------------|-----------|
+| 1 | semi-automated |
+| 2 | portable |
+| 3 | cost efficient |
+| 4 | standard material |
 
 ### problem definition 1.2:
 
 ### The drawing bot must be portable. It should be cost Efficient. And which is semi automated. Which be made up standard part
 
-### |serial number | constraints |
-### |--------------|-----------|
-### | 1 | It should be complete with in 2-3 months |
-### | 2 | The dimension of the bot must be 15-30-25 |
-### | 3 | The weight of the bot should not exceed 2.5 kg |
-### | 4 | The drawing bot will be able to draw sketches on paper |
-### | 5 |
+|serial number | constraints |
+|--------------|-----------|
+| 1 | It should be complete with in 2-3 months |
+| 2 | The dimension of the bot must be 15-30-25 |
+| 3 | The weight of the bot should not exceed 2.5 kg |
+| 4 | The drawing bot will be able to draw sketches on paper |
+| 5 | Use only three motor to build a bot |
 ###  
 # problem definition 1.3:
 
 ### It should be complete with in 2-3 months. Dimensions of the bot must be 15-30-25. The weight of the bot should not exceed 2.5 kg. The drawing bot will be able to draw sketches on paper. 
 
-
-### |serial number | function |
-### |--------------|-----------|
-### | 1 | It contain holder unit which the hold marker |
-### | 2 | The holder which must be hold the paper |
-### | 3 | It contain drawing unit should be able to draw geometric shapes |
-### | 4 | It must send the message after completion of work |
-### | 5 | It can be operated by Bluetooth |
-### | 6 | It should do the x-axis and y-axis movement |
+|serial number | function |
+|--------------|-----------|
+| 1 | It contain holder unit which the hold marker |
+| 2 | The holder which must be hold the paper |
+| 3 | It contain drawing unit should be able to draw geometric shapes |
+| 4 | It must send the message after completion of work |
+| 5 | It can be operated by Bluetooth |
+| 6 | It should do the x-axis and y-axis movement |
 
 # problem definition 1.4:
 
@@ -57,7 +56,7 @@
 
 # problem definition 
 
-## The design of Drawing bot is must be cost efficient and it is semi-automated it must be portable and weight of the machine is about 2kg, and volume of the bot is 15-30-25cm(dimensions), it takes 2-3 months to finish, It does movement along x axis and along y axis It contains holder which holds the pen as well as paper, which able to draw simple geometry shapes.it will operate by application(app)through Bluetooth. After completion of process it will send the indication to user.
+## The design of Drawing bot is must be cost efficient and it is semi-automated it must be portable. What ever the material are using here is must be qualities. And weight of the machine is about 2kg, and volume of the bot is 15-30-25cm(dimensions), The bot will be able to draw sketches on paper not on other object, it takes 2-3 months to finish, It does movement along x and y axis. It contains holder which holds the pen as well as paper, which able to draw simple geometry shapes.it will operate by application(app)through Bluetooth. After completion of process it will send the indication to user.
 
 # functional tree
 ![image](https://user-images.githubusercontent.com/60171036/73820484-e87a5380-4817-11ea-947c-b5e5a86df7be.png)
