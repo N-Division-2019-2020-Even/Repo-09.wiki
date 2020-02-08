@@ -11,7 +11,7 @@
 | what is the weight of the bot? | 2-3 kg | C |
 | How many motors are using to build bot?  | 3-4 motor | C |
 | Does it able to draw sketches on anywhere? | No it should able to draw sketches on paper only | C |
-| Can it draw on any sheets? | C |
+| Can it draw on any sheets? | A4 sheet | C |
 | From what device you want to operate? | Bluetooth | F |
 | Do you need a holder unit to hold the pen or paper? | yes | F |
 | Do you need sensor to detect object? | Its should send the message after completion of work | F | 
@@ -36,10 +36,11 @@
 | 3 | The weight of the bot should not exceed 2.5 kg |
 | 4 | The drawing bot will be able to draw sketches on paper |
 | 5 | Use only three motor to build a bot |
-###  
+| 6 | It should be draw on  A4 sized sheet | 
+
 ##  problem definition 1.2:
 
-### It should be complete with in 2-3 months. Dimensions of the bot must be 15-30-25. The weight of the bot should not exceed 2.5 kg. The drawing bot will be able to draw sketches on paper. 
+### It should be complete with in 2-3 months. Dimensions of the bot must be 15-30-25. The weight of the bot should not exceed 2.5 kg. The drawing bot will be able to draw sketches on paper and paper must be A4 sized. 
 
 |serial number | function |
 |--------------|-----------|
