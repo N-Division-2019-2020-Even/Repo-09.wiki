@@ -10,7 +10,8 @@
 | What is the dimensions of drawing bot? | 15-30-45 | C |
 | what is the weight of the bot? | 2-3 kg | C |
 | How many motors are using to build bot?  | 3-4 motor | C |
-| Does it able to draw sketches on anywhere | no it should able to draw sketches on paper only | C |
+| Does it able to draw sketches on anywhere? | No it should able to draw sketches on paper only | C |
+| Can it draw on any sheets? | C |
 | From what device you want to operate? | Bluetooth | F |
 | Do you need a holder unit to hold the pen or paper? | yes | F |
 | Do you need sensor to detect object? | Its should send the message after completion of work | F | 
