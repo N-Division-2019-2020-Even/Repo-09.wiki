@@ -24,7 +24,7 @@
 #justifications
 |Design idea number|Objective|Score given|Justification|
 |----|-----|-----|------|
-|2|use of standard material|-|It is not accurate as DATUM because here we used servo motor. stepper motor is accurate|
+|2|use of standard material|-|Here we are using good material but it doesn't work while building a bot as DATUM because here we used servo motor.|
 | |cost|-|it is very expensive as compared to datum because it includes two stepper motor and two dc motor and one servo motor and four iron bars |
 | |semi automated|+|it is semi automated because of two stepper and dc motors|
 | |portability|-|it is big in size and it is quite heavy as compared to datum so its will be difficult to carry|
