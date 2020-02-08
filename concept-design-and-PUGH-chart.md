@@ -21,7 +21,19 @@
 | |Score -| | |-23|-25|
 | |TOTAL| |0|-16|-11|
 ## The best concept selected is Design 1
-
+#justifications
+|Design idea number|Objective|Score given|Justification|
+|----|-----|-----|------|
+|2|Accuracy and precise|-|It is not accurate as DATUM because here we used servo motor. stepper motor is accurate|
+| |cost|-|it is very expensive as compared to datum because it includes two stepper motor and two dc motor and one servo motor and four iron bars |
+| |semi automated|+|it is semi automated because of two stepper and dc motors|
+| |portability|-|it is big in size and it is quite heavy as compared to datum so its will be difficult to carry|
+|Design idea number|Objective|Score given|Justification|
+|----|-----|-----|------|
+|3|Accuracy and precise|--|it is not accurate because we use only one dc and one servo motor.|
+| |cost|+|it very cheap as compared to datum because we use only two motors and iron bars |
+| |semi automated|-|it is not semiautomated because it contains less motors as compared to datum |
+| |portability|+|it is very small in size and light in weight as compared to datum|
 # Justification:
 ### This is one of the innovative machine when compared to other machine or projects as it will be very helpful in future. This machine is portable that is we can carry it anywhere that makes it unique from all other. It is cost efficient. It is not completely automated but is semi-automated. It will be very helpful for those works which require accuracy and precision. So it involves in all our objective. By using edge clamp we prepare this holding unit so is can easily hold the pen and paper as well. Here we are using conveyer belt mechanism (X-Y plotter) for X- axis movement we use one stepper motor, similarly for Y axis movement we use another stepper motor, and for holding we are using toy server motor. Using marker we draw the simple geometric shapes. So it might be one of the best design and an innovative design. Which will be very helpful for future aspects also.  Hence we took this design as our project
 
