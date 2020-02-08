@@ -13,7 +13,7 @@
 # PUGH CHART
 |SL.NO|Objective|Weightage|Design 1|Design 2|Design 3|
 |---|---|---|---|---|---|
-|1|Accuracy and precise|9|DATUM|-|--|
+|1|use of standard material|9|DATUM|-|--|
 |2|cost|8|DATUM|-|+|
 |3|Semi automated|7|DATUM|+|-|
 |4|Portability|6|DATUM|-|+|
@@ -24,14 +24,14 @@
 #justifications
 |Design idea number|Objective|Score given|Justification|
 |----|-----|-----|------|
-|2|Accuracy and precise|-|It is not accurate as DATUM because here we used servo motor. stepper motor is accurate|
+|2|use of standard material|-|It is not accurate as DATUM because here we used servo motor. stepper motor is accurate|
 | |cost|-|it is very expensive as compared to datum because it includes two stepper motor and two dc motor and one servo motor and four iron bars |
 | |semi automated|+|it is semi automated because of two stepper and dc motors|
 | |portability|-|it is big in size and it is quite heavy as compared to datum so its will be difficult to carry|
 
 |Design idea number|Objective|Score given|Justification|
 |----|-----|-----|------|
-|3|Accuracy and precise|--|it is not accurate because we use only one dc and one servo motor.|
+|3|use of standard material|--|In this model simple material are gonna use so  because we use only one dc and one servo motor.|
 | |cost|+|it very cheap as compared to datum because we use only two motors and iron bars |
 | |semi automated|-|it is not semiautomated because it contains less motors as compared to datum |
 | |portability|+|it is very small in size and light in weight as compared to datum|
