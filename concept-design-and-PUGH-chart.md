@@ -28,6 +28,7 @@
 | |cost|-|it is very expensive as compared to datum because it includes two stepper motor and two dc motor and one servo motor and four iron bars |
 | |semi automated|+|it is semi automated because of two stepper and dc motors|
 | |portability|-|it is big in size and it is quite heavy as compared to datum so its will be difficult to carry|
+
 |Design idea number|Objective|Score given|Justification|
 |----|-----|-----|------|
 |3|Accuracy and precise|--|it is not accurate because we use only one dc and one servo motor.|
